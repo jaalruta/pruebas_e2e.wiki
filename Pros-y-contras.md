@@ -6,17 +6,17 @@
 
 
 ## Contras
-* ddd
-* dds
+* Diversos problemas y fallas para su instalación
+
 
 # Cypress
 
 ## Pros
-* ddd
-* dds
+* Es una herramienta de fácil instalación, los pasos son sencillos y claros
+* Genera videos después de la ejecución de cada una de las pruebas.
 
 ## Contras
-* ddd
-* dds
+* Dificultad para localizar elementos o selectores
+
 
 
